@@ -1,0 +1,5 @@
+{
+  "name": "Store Management System",
+  "description": "A comprehensive system for managing a physical store's inventory, sales, and reporting. It features role-based access for administrators and managers, a modern dashboard, product and user management, and sales tracking with data visualization.",
+  "requestFramePermissions": []
+}
